@@ -1,4 +1,4 @@
-The current document gathers the main insights of the UX Evaluation Test of our Prototyping Stage. The time planned for the test was 30 minutes and it took around 35 minutes to be completed. The test protocol structure might be found on the [UX Evaluation Protocol - Formative Stage](https://gits-15.sys.kth.se/iprog-students/cfranze-ebrunius-edsr-puta-HT25-Project/wiki/UX-%E2%80%90-Formative-Stage-%E2%80%90-Evaluation-Protocol)
+The current document gathers the main insights of the UX Evaluation Test of our Prototyping Stage. The time planned for the test was 30 minutes and it took around 35 minutes to be completed. The test protocol structure might be found on the [UX Evaluation Protocol - Formative Stage](https://github.com/Esantos93/UrbanExplorer-Web-App/wiki/UX-%E2%80%90-Formative-Stage-%E2%80%90-Evaluation-Protocol)
 
 ## Formative Evaluation: Task Performance
 
