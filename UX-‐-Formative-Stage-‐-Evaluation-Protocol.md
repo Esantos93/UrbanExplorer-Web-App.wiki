@@ -56,4 +56,4 @@ Ask the user to perform the following tasks. The categories **Action** and **Que
 
 ## User Test
 
-You might find the results of the test in [Formative Stage ‐ Test Results](https://gits-15.sys.kth.se/iprog-students/cfranze-ebrunius-edsr-puta-HT25-Project/wiki/UX-%E2%80%90-Formative-Stage-%E2%80%90-Documentation)
+You might find the results of the test in [Formative Stage ‐ Test Results](https://github.com/Esantos93/UrbanExplorer-Web-App/wiki/UX-%E2%80%90-Formative-Stage-%E2%80%90-Documentation)
